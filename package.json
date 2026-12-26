@@ -55,7 +55,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@dephub/eslint-js": "^1.0.9",
+    "@dephub/eslint-js": "^1.1.0",
     "@types/eslint": "^9.6.1",
     "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^10.17.0",

@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@dephub/eslint-js':
-        specifier: ^1.0.9
-        version: 1.0.9(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(typescript@6.0.3)
+        specifier: ^1.1.0
+        version: 1.1.0(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(typescript@6.0.3)
       '@types/eslint':
         specifier: ^9.6.1
         version: 9.6.1
@@ -60,8 +60,8 @@ packages:
     engines: {node: '>=24.0.0'}
     hasBin: true
 
-  '@dephub/eslint-js@1.0.9':
-    resolution: {integrity: sha512-b3tRCN7KnUk3razWyOsB3Zpxw4sBOcH6zw05/0beYq96++yUOG3YxVfM5wWqbIr/4DrbR8Yv8KUnKbYptviM3w==}
+  '@dephub/eslint-js@1.1.0':
+    resolution: {integrity: sha512-yr/zoA0z8yyEiWc/KibK6qN6WOqa2hiyDeXLv70/EErR01+b8JYbEK+2i5klkHpykBF4LzEsRhGJO047Aprzig==}
     engines: {node: '>=24.0.0'}
 
   '@dephub/table@1.0.1':
@@ -951,7 +951,7 @@ snapshots:
     dependencies:
       '@dephub/table': 1.0.1
 
-  '@dephub/eslint-js@1.0.9(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(typescript@6.0.3)':
+  '@dephub/eslint-js@1.1.0(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0)
       '@types/eslint': 9.6.1
