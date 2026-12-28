@@ -7,7 +7,6 @@
   "main": "./dist/index.js",
   "scripts": {
     "prepublishOnly": "pnpm test && pnpm build && pnpm check",
-    "release": "pnpm publish",
     "docs": "lineo md 'src/**/*.ts' --outFile code.md --outDir temp",
     "test": "node --test",
     "check": "pnpm fmt && pnpm lint && pnpm check-types",
@@ -17,8 +16,7 @@
     "clean": "rm -rf dist",
     "prepack": "pnpm check && pnpm build",
     "pack": "pnpm pack",
-    "build": "tsb build",
-    "dev": "vite build -w"
+    "build": "tsb build"
   },
   "keywords": [
     "eslint-ts",
